@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="SIGEBI.Domain/SIGEBI.Domain.csproj" />
+  <Project Path="SIGEBI.Web/SIGEBI.Web.csproj" Id="c13a4e6b-699f-483b-aaec-56c3d40d5ba7" />
+</Solution>
